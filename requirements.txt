@@ -1,0 +1,6 @@
+streamlit
+kafka-python
+faker
+pyspark==3.5.0
+redis
+pandas
